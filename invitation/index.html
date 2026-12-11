@@ -1,0 +1,886 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+
+<meta property="og:type" content="website" />
+<meta property="og:title" content="김지민 · 최수진 양가 상견례 초대장" />
+<meta property="og:description" content="2026년 12월 19일 (토) 오전 11시 30분 · 송도 팔진향 한옥마을점" />
+<meta property="og:url" content="https://https://jimin-and-sujin-1219.netlify.app/" />
+<meta property="og:image" content="https://https://jimin-and-sujin-1219.netlify.app/og-thumb.png" />
+
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=2.5">
+    <title>김지민 · 최수진 | 양가 상견례 초대장</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Korean Boutique Editorial Fonts: Noto Serif KR, Gowun Batang, Cormorant Garamond, Pretendard -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Gowun+Batang:wght@400;700&family=Noto+Serif+KR:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+
+    <style>
+        :root {
+            --paper-ivory: #FAF8F5;
+            --paper-sand: #F2EDE4;
+            --ink-charcoal: #1E1D1B;
+            --ink-taupe: #6E6961;
+            --accent-burgundy: #5A2A2D;
+            --accent-olive: #6B705C;
+            --hairline: #E5DFD5;
+        }
+
+        * {
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Noto Serif KR', 'Gowun Batang', serif;
+            background-color: #EFECE6;
+            color: var(--ink-charcoal);
+            margin: 0;
+            padding: 0;
+            min-height: 100dvh;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            letter-spacing: -0.015em;
+        }
+
+        .font-editorial {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+        }
+
+        .font-batang {
+            font-family: 'Gowun Batang', 'Noto Serif KR', serif;
+        }
+
+        .font-sans-ui {
+            font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+        }
+
+        /* Subtle Fine-Grain Gallery Paper Texture */
+        .gallery-paper {
+            background-color: var(--paper-ivory);
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='paperGrain'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.35  0 0 0 0 0.32  0 0 0 0 0.28  0 0 0 0.032 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23paperGrain)'/%3E%3C/svg%3E");
+        }
+
+        .hairline-b {
+            border-bottom: 0.5px solid var(--hairline);
+        }
+
+        .hairline-t {
+            border-top: 0.5px solid var(--hairline);
+        }
+
+        .hairline-all {
+            border: 0.5px solid var(--hairline);
+        }
+
+        /* =================================================================
+           1. SLEEK TRANSLUCENT VELLUM / LINEN OPENING COVER
+        ================================================================== */
+        #vellum-cover {
+            position: fixed;
+            inset: 0;
+            z-index: 9000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: rgba(239, 236, 230, 0.96);
+            transition: opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1),
+                        visibility 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+            cursor: pointer;
+            user-select: none;
+        }
+
+        #vellum-cover.is-opened {
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+        }
+
+        .vellum-stage {
+            position: relative;
+            width: 100%;
+            max-width: 430px;
+            height: 100dvh;
+            background: linear-gradient(180deg, rgba(250, 248, 245, 0.94) 0%, rgba(242, 237, 228, 0.96) 100%);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border-left: 0.5px solid var(--hairline);
+            border-right: 0.5px solid var(--hairline);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 28px 28px 44px;
+            overflow: hidden;
+            transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        #vellum-cover.is-opened .vellum-stage {
+            transform: scale(1.025);
+        }
+
+        /* Minimalist Monogram Wax Seal Button */
+        .monogram-seal-btn {
+            width: 68px;
+            height: 68px;
+            border-radius: 9999px;
+            border: 0.5px solid rgba(90, 42, 45, 0.35);
+            background-color: rgba(250, 248, 245, 0.85);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+                        border-color 0.35s ease,
+                        background-color 0.35s ease;
+        }
+
+        .vellum-stage:hover .monogram-seal-btn {
+            transform: scale(1.04);
+            border-color: var(--accent-burgundy);
+            background-color: #FFFFFF;
+        }
+
+        /* =================================================================
+           2. MOBILE BOUTIQUE INVITATION SHELL (max-width: 430px)
+        ================================================================== */
+        .invitation-shell {
+            width: 100%;
+            max-width: 430px;
+            min-height: 100dvh;
+            border-left: 0.5px solid var(--hairline);
+            border-right: 0.5px solid var(--hairline);
+            position: relative;
+        }
+
+        /* Scroll-Triggered Gentle Fade-Up */
+        .reveal-section {
+            opacity: 0;
+            transform: translateY(18px);
+            transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+                        transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+            will-change: opacity, transform;
+        }
+
+        .reveal-section.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Architectural Editorial Arch Frame */
+        .editorial-arch-frame {
+            border-radius: 190px 190px 0 0;
+            border: 0.5px solid #D8D0C3;
+            background-color: var(--paper-sand);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .editorial-arch-inner {
+            border-radius: 184px 184px 0 0;
+            border: 0.5px solid rgba(216, 208, 195, 0.65);
+        }
+
+        /* Elder-Friendly Large Typography Mode */
+        body.large-text .txt-body {
+            font-size: 1.125rem !important;
+            line-height: 2.2 !important;
+        }
+
+        body.large-text .txt-sub {
+            font-size: 0.98rem !important;
+            line-height: 1.85 !important;
+        }
+
+        body.large-text .txt-title {
+            font-size: 1.4rem !important;
+        }
+
+        body.large-text .txt-meta {
+            font-size: 0.85rem !important;
+        }
+    </style>
+</head>
+<body class="flex flex-col items-center selection:bg-[#5A2A2D]/10 selection:text-[#5A2A2D]">
+
+    <!-- =====================================================================
+         1. MINIMALIST TRANSLUCENT VELLUM OPENING COVER
+    ====================================================================== -->
+    <div id="vellum-cover" role="button" tabindex="0" aria-label="초대장 열기" onclick="openVellumCover()" onkeydown="handleCoverKey(event)">
+        <div class="vellum-stage">
+            <!-- Top Row: Discreet SKIP -->
+            <div class="relative z-10 flex items-center justify-between w-full">
+                <span class="font-editorial text-[11px] tracking-[0.26em] text-[#6E6961] uppercase">
+                    Family Meeting
+                </span>
+                <button type="button" onclick="skipVellumCover(event)"
+                        class="font-sans-ui text-[11px] tracking-[0.18em] text-[#6E6961] hover:text-[#1E1D1B] py-1 px-2 transition">
+                    SKIP
+                </button>
+            </div>
+
+            <!-- Center Vellum Typography & Monogram Seal -->
+            <div class="relative z-10 flex flex-col items-center text-center my-auto px-2">
+                <p class="font-editorial text-xs tracking-[0.34em] text-[#6E6961] uppercase">
+                    INVITATION
+                </p>
+
+                <div class="w-[0.5px] h-9 bg-[#D8D0C3] my-5"></div>
+
+                <p class="text-[13px] text-[#6E6961] font-light tracking-[0.06em]">
+                    양가 상견례에 초대합니다
+                </p>
+
+                <h1 class="text-[22px] font-normal text-[#1E1D1B] tracking-[0.22em] mt-3.5 pl-[0.22em]">
+                    김지민 · 최수진
+                </h1>
+
+                <p class="font-editorial text-[13px] tracking-[0.2em] text-[#6E6961] mt-3.5 uppercase">
+                    2026. 12. 19 SAT 11:30 AM
+                </p>
+
+                <!-- Minimalist Vertical Hairline & Monogram Seal Button -->
+                <div class="w-[0.5px] h-11 bg-[#D8D0C3] mt-8 mb-5"></div>
+
+                <div class="monogram-seal-btn">
+                    <span class="font-editorial italic text-xl text-[#5A2A2D] tracking-wider">J&amp;S</span>
+                </div>
+
+                <span class="font-sans-ui text-[11px] tracking-[0.22em] text-[#6E6961] mt-4 uppercase">
+                    초대장 열기 · OPEN
+                </span>
+            </div>
+
+            <!-- Bottom Vellum Caption -->
+            <div class="relative z-10 text-center">
+                <p class="text-[11px] text-[#6E6961]/80 tracking-[0.12em] font-light">
+                    송도 팔진향 한옥마을점
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         2. MAIN KOREAN BOUTIQUE EDITORIAL INVITATION SHELL
+    ====================================================================== -->
+    <main class="invitation-shell gallery-paper">
+
+        <!-- Minimal Top Utility Header -->
+        <header class="sticky top-0 z-40 px-5 py-3.5 flex items-center justify-between bg-[#FAF8F5]/90 backdrop-blur-md hairline-b">
+            <button type="button" onclick="replayVellumCover()"
+                    class="font-sans-ui text-[11px] tracking-[0.04em] text-[#6E6961] hover:text-[#1E1D1B] py-1 transition">
+                커버 다시보기
+            </button>
+
+            <span class="font-editorial italic text-sm text-[#5A2A2D] tracking-[0.14em]">
+                J &amp; S
+            </span>
+
+            <button type="button" onclick="toggleLargeText()"
+                    class="font-sans-ui text-[11px] tracking-[0.04em] text-[#1E1D1B] border border-[#D8D0C3] bg-[#FAF8F5] hover:bg-[#F2EDE4] px-2.5 py-1 transition">
+                <span id="font-size-label">글자 크게</span>
+            </button>
+        </header>
+
+        <!-- =================================================================
+             SECTION 1: HIGH-FASHION EDITORIAL HERO
+        ================================================================== -->
+        <section class="px-6 pt-12 pb-16 text-center hairline-b">
+            <div>
+                <p class="font-editorial text-[11px] tracking-[0.34em] text-[#6E6961] uppercase">
+                    THE FIRST FAMILY GATHERING
+                </p>
+
+                <!-- Architectural Arch Frame -->
+                <div class="editorial-arch-frame max-w-[310px] mx-auto mt-7 p-2.5">
+                    <div class="editorial-arch-inner px-6 pt-14 pb-12 flex flex-col items-center">
+                        <!-- Restrained Botanical Hairline Monogram -->
+                        <svg class="w-12 h-12 text-[#6B705C] mb-5" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="0.85">
+                            <path d="M32 54V14" />
+                            <path d="M32 42C24 41 19 35 19 28C26 28 31 34 32 42Z" />
+                            <path d="M32 34C40 33 45 27 45 20C38 20 33 26 32 34Z" />
+                            <path d="M32 24C26 23 23 18 23 13C28 13 31 18 32 24Z" />
+                            <circle cx="32" cy="10" r="1.5" fill="#5A2A2D" stroke="none" />
+                        </svg>
+
+                        <span class="font-editorial italic text-[34px] text-[#5A2A2D] leading-none tracking-wider">
+                            J &amp; S
+                        </span>
+
+                        <div class="w-8 h-[0.5px] bg-[#D8D0C3] my-6"></div>
+
+                        <h1 class="text-[21px] font-normal text-[#1E1D1B] tracking-[0.2em] pl-[0.2em]">
+                            김지민 · 최수진
+                        </h1>
+
+                        <p class="txt-meta text-[12.5px] text-[#6E6961] font-light mt-3 leading-relaxed">
+                            양가 부모님과 가족분들을 모시고<br>
+                            상견례에 초대합니다
+                        </p>
+                        <div class="w-full hairline-t mt-8 pt-6 space-y-2">
+                            <p class="txt-meta text-[13px] text-[#1E1D1B] font-normal tracking-[0.04em] leading-relaxed">
+                                2026년 12월 19일 토요일<br>
+                                오전 11시 30분
+                            </p>
+                            <p class="txt-meta text-[12.5px] text-[#6E6961] font-light">
+                                송도 팔진향 한옥마을점
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================================
+             SECTION 2: GREETING ('소중한 인연의 시작')
+        ================================================================== -->
+        <section class="px-7 py-20 text-center hairline-b reveal-section">
+            <div>
+                <p class="font-editorial text-[11px] tracking-[0.32em] text-[#6B705C] uppercase">
+                    GREETING
+                </p>
+
+                <h2 class="txt-title text-[19px] font-normal text-[#1E1D1B] tracking-[0.12em] mt-3">
+                    소중한 인연의 시작
+                </h2>
+
+                <div class="w-[0.5px] h-8 bg-[#D8D0C3] mx-auto my-8"></div>
+
+                <p class="txt-body text-[14.5px] text-[#1E1D1B]/90 font-batang font-normal leading-[2.15] break-keep">
+                    서로 다른 두 가족이 만나<br>
+                    하나의 소중한 인연을 맺고자 합니다.<br>
+                    양가 부모님과 가족분들을 모시고<br>
+                    정식으로 인사드리는 자리를 마련하였습니다.<br>
+                    바쁘시더라도 부디 참석하시어<br>
+                    저희 두 사람의 앞날을 축복해 주시기 바랍니다.
+                </p>
+
+                <div class="w-8 h-[0.5px] bg-[#D8D0C3] mx-auto my-9"></div>
+
+                <p class="txt-sub text-[14.5px] font-normal text-[#1E1D1B] tracking-[0.2em] pl-[0.2em]">
+                    김지민 · 최수진 올림
+                </p>
+            </div>
+        </section>
+
+        <!-- =================================================================
+             SECTION 3: MINIMALIST EDITORIAL CALENDAR & D-DAY
+        ================================================================== -->
+        <section class="px-7 py-20 text-center bg-[#F2EDE4]/45 hairline-b reveal-section">
+            <p class="font-editorial text-[11px] tracking-[0.32em] text-[#6B705C] uppercase">
+                DATE &amp; TIME
+            </p>
+
+            <div class="mt-4">
+                <p class="font-editorial text-[32px] text-[#1E1D1B] tracking-[0.14em] leading-none">
+                    2026. 12
+                </p>
+                <p class="font-editorial text-[15px] text-[#5A2A2D] tracking-[0.22em] mt-2.5 uppercase">
+                    19 SAT · AM 11:30
+                </p>
+            </div>
+
+            <p id="dday-pill" class="inline-block font-sans-ui text-[11px] tracking-[0.1em] text-[#6E6961] border border-[#D8D0C3] bg-[#FAF8F5] px-3.5 py-1 mt-4">
+                상견례 D-8
+            </p>
+
+            <!-- Ultra-Clean Hairline December 2026 Calendar Grid -->
+            <div class="max-w-[316px] mx-auto mt-9 pt-7 pb-7 hairline-t hairline-b">
+                <div class="grid grid-cols-7 text-center font-sans-ui text-[11px] tracking-[0.08em] text-[#6E6961] mb-4">
+                    <span class="text-[#5A2A2D]/75">SUN</span>
+                    <span>MON</span>
+                    <span>TUE</span>
+                    <span>WED</span>
+                    <span>THU</span>
+                    <span>FRI</span>
+                    <span class="text-[#1E1D1B] font-medium">SAT</span>
+                </div>
+
+                <!-- Dec 1, 2026 starts on Tuesday -->
+                <div class="grid grid-cols-7 text-center font-sans-ui text-[13px] gap-y-3 items-center text-[#1E1D1B]/85">
+                    <span></span>
+                    <span></span>
+                    <span>1</span>
+                    <span>2</span>
+                    <span>3</span>
+                    <span>4</span>
+                    <span>5</span>
+
+                    <span class="text-[#5A2A2D]/75">6</span>
+                    <span>7</span>
+                    <span>8</span>
+                    <span>9</span>
+                    <span>10</span>
+                    <span>11</span>
+                    <span>12</span>
+
+                    <span class="text-[#5A2A2D]/75">13</span>
+                    <span>14</span>
+                    <span>15</span>
+                    <span>16</span>
+                    <span>17</span>
+                    <span>18</span>
+                    <!-- Refined Thin Circle/Dot Highlight on Saturday Dec 19 -->
+                    <span class="relative mx-auto w-8 h-8 rounded-full border border-[#5A2A2D] bg-[#5A2A2D] text-[#FAF8F5] font-medium flex items-center justify-center">
+                        19
+                        <span class="absolute -bottom-1.5 w-1 h-1 rounded-full bg-[#5A2A2D]"></span>
+                    </span>
+
+                    <span class="text-[#5A2A2D]/75">20</span>
+                    <span>21</span>
+                    <span>22</span>
+                    <span>23</span>
+                    <span>24</span>
+                    <span class="text-[#5A2A2D]/75">25</span>
+                    <span>26</span>
+
+                    <span class="text-[#5A2A2D]/75">27</span>
+                    <span>28</span>
+                    <span>29</span>
+                    <span>30</span>
+                    <span>31</span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+
+            <!-- Sleek Outline Calendar Buttons -->
+            <div class="max-w-[316px] mx-auto mt-7 grid grid-cols-2 gap-2.5 font-sans-ui">
+                <button type="button" onclick="downloadICS()"
+                        class="py-3 px-3 hairline-all bg-[#FAF8F5] hover:bg-[#1E1D1B] hover:text-[#FAF8F5] text-[#1E1D1B] text-[12px] tracking-[0.02em] transition">
+                    캘린더에 일정 저장
+                </button>
+
+                <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=%EA%B9%80%EC%A7%80%EB%AF%BC+%C2%B7+%EC%B5%9C%EC%88%98%EC%A7%84+%EC%83%81%EA%B2%AC%EB%A1%80&dates=20261219T023000Z/20261219T043000Z&details=%EC%98%88%EC%95%BD%EC%9E%90%EB%AA%85%3A+%EC%B5%9C%EC%88%98%EC%A7%84+(8%EB%AA%85+%EB%A3%B8+%EC%98%88%EC%95%BD)&location=%ED%8C%94%EC%A7%84%ED%96%A5+%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84%EC%A0%90+(%EC%9D%B8%EC%B2%9C+%EC%97%B0%EC%88%98%EA%B5%AC+%ED%85%8C%ED%81%AC%EB%85%B8%ED%8C%8C%ED%81%AC%EB%A1%9C+180)"
+                   target="_blank" rel="noopener noreferrer"
+                   class="py-3 px-3 hairline-all bg-[#FAF8F5] hover:bg-[#1E1D1B] hover:text-[#FAF8F5] text-[#1E1D1B] text-[12px] tracking-[0.02em] flex items-center justify-center transition">
+                    Google 캘린더 등록
+                </a>
+            </div>
+        </section>
+
+        <!-- =================================================================
+             SECTION 4: LOCATION &ARCHITECTURAL VECTOR MAP ('오시는 길')
+        ================================================================== -->
+        <section class="px-6 py-20 text-center reveal-section">
+            <p class="font-editorial text-[11px] tracking-[0.32em] text-[#6B705C] uppercase">
+                LOCATION
+            </p>
+
+            <h2 class="txt-title text-[19px] font-normal text-[#1E1D1B] tracking-[0.12em] mt-2.5">
+                오시는 길
+            </h2>
+
+            <!-- Venue, Address & Reservation Badge -->
+            <div class="mt-7 space-y-1.5">
+                <p class="txt-title text-[17px] font-medium text-[#1E1D1B]">
+                    팔진향 한옥마을점
+                </p>
+                <p class="txt-sub text-[13.5px] text-[#6E6961] font-light">
+                    인천 연수구 테크노파크로 180 (송도동)
+                </p>
+                <div class="pt-2">
+                    <span class="inline-block font-sans-ui text-[12px] text-[#5A2A2D] bg-[#F2EDE4] border border-[#DDD4C6] px-3.5 py-1 tracking-[0.03em]">
+                        예약자명 : 최수진
+                    </span>
+                </div>
+            </div>
+
+            <!-- Architectural Monochrome Warm Sand & Taupe Vector Map of Songdo -->
+            <div class="mt-8 hairline-all bg-[#F2EDE4] overflow-hidden">
+                <svg viewBox="0 0 400 320" class="w-full h-auto block font-sans-ui" role="img" aria-label="송도 팔진향 한옥마을점 약도">
+                    <!-- Base Sand Paper Canvas -->
+                    <rect width="400" height="320" fill="#F3EFE7" />
+
+                    <!-- Songdo Central Park Greenish-Taupe Zone (Top Left) -->
+                    <polygon points="0,0 165,0 135,75 88,125 0,108" fill="#E4E6DC" />
+                    <text x="58" y="42" font-size="8.5" fill="#6B705C" font-weight="500" text-anchor="middle">송도센트럴파크</text>
+
+                    <!-- Minor Neighborhood Streets -->
+                    <g stroke="#E3DDD2" stroke-width="4" stroke-linecap="round" fill="none">
+                        <path d="M 225 18 L 285 65" />
+                        <path d="M 285 65 L 235 125" />
+                        <path d="M 122 155 L 78 215" />
+                        <path d="M 162 212 L 118 272" />
+                        <path d="M 235 232 L 298 282" />
+                        <path d="M 332 135 L 385 178" />
+                    </g>
+
+                    <!-- Major Arterial Roads (Warm Ivory Fill with Taupe Hairline Stroke) -->
+                    <g stroke="#CFC7B8" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+                        <!-- Incheon Tower-daero (인천타워대로) -->
+                        <path d="M 38 0 L 96 125 L 185 285 L 205 320" />
+                        <!-- Central-ro (센트럴로) -->
+                        <path d="M 122 0 L 245 96 L 375 198" />
+                        <!-- Technopark-ro (테크노파크로) -->
+                        <path d="M 96 125 L 248 242 L 348 320" />
+                        <!-- Convensia-daero (컨벤시아대로) -->
+                        <path d="M 365 65 L 248 212 L 165 320" />
+                    </g>
+
+                    <g stroke="#FAF8F5" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+                        <!-- Incheon Tower-daero -->
+                        <path d="M 38 0 L 96 125 L 185 285 L 205 320" />
+                        <!-- Central-ro -->
+                        <path d="M 122 0 L 245 96 L 375 198" />
+                        <!-- Technopark-ro -->
+                        <path d="M 96 125 L 248 242 L 348 320" />
+                        <!-- Convensia-daero -->
+                        <path d="M 365 65 L 248 212 L 165 320" />
+                    </g>
+
+                    <!-- Road Labels -->
+                    <g font-size="7.5" fill="#7B756B" font-weight="500" text-anchor="middle">
+                        <text x="126" y="182" transform="rotate(61 126 182)">인천타워대로</text>
+                        <text x="208" y="66" transform="rotate(38 208 66)">센트럴로</text>
+                        <text x="206" y="209" transform="rotate(38 206 209)">테크노파크로</text>
+                        <text x="315" y="128" transform="rotate(-51 315 128)">컨벤시아대로</text>
+                    </g>
+
+                    <!-- Subway Station Badges (M) -->
+                    <!-- Central Park Station (센트럴파크역) -->
+                    <g transform="translate(88, 114)">
+                        <circle cx="0" cy="0" r="8" fill="#6E6961" />
+                        <text x="0" y="3" font-size="8" fill="#FAF8F5" font-weight="700" text-anchor="middle">M</text>
+                        <text x="-14" y="18" font-size="8.5" fill="#1E1D1B" font-weight="600" text-anchor="end">센트럴파크역</text>
+                    </g>
+
+                    <!-- Incheon Nat'l Univ. Station (인천대입구역) -->
+                    <g transform="translate(186, 286)">
+                        <circle cx="0" cy="0" r="8" fill="#6E6961" />
+                        <text x="0" y="3" font-size="8" fill="#FAF8F5" font-weight="700" text-anchor="middle">M</text>
+                        <text x="-14" y="3" font-size="8.5" fill="#1E1D1B" font-weight="600" text-anchor="end">인천대입구역</text>
+                    </g>
+
+                    <!-- Landmark Labels -->
+                    <text x="275" y="232" font-size="8.5" fill="#6E6961" font-weight="500" text-anchor="start">롯데마트 송도점</text>
+                    <text x="165" y="254" font-size="7.5" fill="#8A8479" text-anchor="end">인천스타트업파크</text>
+                    <text x="64" y="156" font-size="7.5" fill="#8A8479" text-anchor="end">송도아트윈푸르지오</text>
+
+                    <!-- Destination Pin: 팔진향 한옥마을점 -->
+                    <g transform="translate(178, 168)">
+                        <!-- Subtle Concentric Halo -->
+                        <circle cx="0" cy="0" r="22" fill="#5A2A2D" fill-opacity="0.08" />
+                        <circle cx="0" cy="0" r="12" fill="#5A2A2D" fill-opacity="0.16" />
+
+                        <!-- Architectural Teardrop Burgundy Pin -->
+                        <path d="M 0 -24 C -8.5 -24 -15 -17.5 -15 -9 C -15 1.5 0 13 0 13 C 0 13 15 1.5 15 -9 C 15 -17.5 8.5 -24 0 -24 Z" fill="#5A2A2D" />
+                        <circle cx="0" cy="-9.5" r="4.5" fill="#FAF8F5" />
+
+                        <!-- Crisp Venue Callout Label -->
+                        <rect x="-56" y="-54" width="112" height="24" rx="2" fill="#FAF8F5" stroke="#5A2A2D" stroke-width="0.75" />
+                        <text x="0" y="-39" font-size="9.5" fill="#5A2A2D" font-weight="700" text-anchor="middle">팔진향 한옥마을점</text>
+                    </g>
+                </svg>
+            </div>
+
+            <!-- Interactive Action Row: Naver Map, Copy Address, Share -->
+            <div class="mt-4 grid grid-cols-3 gap-2 font-sans-ui">
+                <a href="http://naver.me/Ge8xMgyA"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="col-span-3 sm:col-span-1 py-3 px-2.5 bg-[#1E1D1B] hover:bg-[#5A2A2D] text-[#FAF8F5] text-[12px] font-medium tracking-[0.02em] flex items-center justify-center gap-1.5 transition">
+                    <span class="font-bold text-[11px]">N</span>
+                    <span>네이버 지도 바로가기</span>
+                </a>
+
+                <button type="button" onclick="copyAddress()"
+                        class="col-span-3 sm:col-span-1 py-3 px-2.5 hairline-all bg-[#FAF8F5] hover:bg-[#F2EDE4] text-[#1E1D1B] text-[12px] tracking-[0.02em] transition">
+                    주소 복사
+                </button>
+
+                <button type="button" onclick="shareInvitation()"
+                        class="col-span-3 sm:col-span-1 py-3 px-2.5 hairline-all bg-[#FAF8F5] hover:bg-[#F2EDE4] text-[#1E1D1B] text-[12px] tracking-[0.02em] transition">
+                    공유하기
+                </button>
+            </div>
+
+            <!-- Concise Transit & Parking Information Block -->
+            <div class="mt-8 pt-7 hairline-t text-left font-sans-ui space-y-4 txt-sub text-[12.5px] text-[#6E6961] leading-relaxed break-keep">
+                <div>
+                    <p class="text-[#1E1D1B] font-medium mb-0.5">지하철 안내</p>
+                    <p>인천 1호선 센트럴파크역 · 인천대입구역 인근 (도보 이동 가능)</p>
+                </div>
+
+                <div>
+                    <p class="text-[#1E1D1B] font-medium mb-0.5">주차 안내</p>
+                    <p>팔진향 한옥마을점 건물 내 주차 이용 가능</p>
+                    <p class="mt-0.5 text-[#5A2A2D]">건물 내 주차 공간이 없을 시에는 송도센트럴파크 지하 주차장을 이용해 주시기 바랍니다.</p>
+                </div>
+
+                <div>
+                    <p class="text-[#1E1D1B] font-medium mb-0.5">예약 확인</p>
+                    <p>매장 도착 시 <span class="text-[#1E1D1B] font-medium">‘최수진’</span> 예약자명으로 안내받으실 수 있습니다.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================================
+             FOOTER (CLEAN EDITORIAL CLOSING + SUBTLE SHARE / COPY)
+        ================================================================== -->
+        <footer class="px-6 pt-14 pb-16 text-center bg-[#F2EDE4]/35 hairline-t">
+            <p class="font-editorial italic text-base text-[#5A2A2D] tracking-[0.16em]">
+                Thank You
+            </p>
+            <p class="text-[13px] text-[#1E1D1B] font-normal tracking-[0.18em] pl-[0.18em] mt-2.5">
+                김지민 · 최수진 올림
+            </p>
+
+            <div class="mt-7 flex items-center justify-center gap-4 font-sans-ui text-[11.5px] text-[#6E6961]">
+                <button type="button" onclick="copyInvitationLink()"
+                        class="hover:text-[#1E1D1B] underline underline-offset-4 decoration-[#D8D0C3] transition">
+                    초대장 링크 복사
+                </button>
+                <span class="text-[#D8D0C3]">|</span>
+                <button type="button" onclick="shareInvitation()"
+                        class="hover:text-[#1E1D1B] underline underline-offset-4 decoration-[#D8D0C3] transition">
+                    카카오톡 · 문자 공유
+                </button>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- Hidden Textarea Fallback for Clipboard Copy -->
+    <textarea id="clipboard-helper" class="sr-only" aria-hidden="true" readonly></textarea>
+
+    <!-- Sleek Minimalist Toast Notification -->
+    <div id="minimal-toast" role="status" aria-live="polite"
+         class="fixed bottom-6 left-1/2 -translate-x-1/2 z-[10000] px-4 py-2.5 bg-[#1E1D1B] text-[#FAF8F5] font-sans-ui text-[12px] tracking-[0.02em] border border-[#3A3834] opacity-0 translate-y-3 pointer-events-none transition-all duration-300 whitespace-nowrap">
+        <span id="minimal-toast-text">주소가 복사되었습니다</span>
+    </div>
+
+    <script>
+        let isLargeText = false;
+        let toastTimeout = null;
+
+        /**
+         * 1. Translucent Vellum Opening Cover Controls
+         */
+        function openVellumCover() {
+            const cover = document.getElementById('vellum-cover');
+            if (!cover) return;
+            cover.classList.add('is-opened');
+        }
+
+        function skipVellumCover(event) {
+            if (event) event.stopPropagation();
+            openVellumCover();
+        }
+
+        function handleCoverKey(event) {
+            if (event.key === 'Enter' || event.key === ' ') {
+                event.preventDefault();
+                openVellumCover();
+            }
+        }
+
+        function replayVellumCover() {
+            const cover = document.getElementById('vellum-cover');
+            if (!cover) return;
+            cover.classList.remove('is-opened');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        /**
+         * 2. Elder-Friendly Typography Scale Toggle
+         */
+        function toggleLargeText() {
+            isLargeText = !isLargeText;
+            document.body.classList.toggle('large-text', isLargeText);
+            const label = document.getElementById('font-size-label');
+            if (label) {
+                label.textContent = isLargeText ? '기본 글자' : '글자 크게';
+            }
+            showToast(isLargeText ? '큰 글씨 모드로 전환되었습니다' : '기본 글씨 크기로 돌아왔습니다');
+        }
+
+        /**
+         * 3. Real-Time D-Day Calculation (2026-12-19)
+         */
+        function updateDDay() {
+            const pill = document.getElementById('dday-pill');
+            if (!pill) return;
+
+            const target = new Date(2026, 11, 19);
+            target.setHours(0, 0, 0, 0);
+
+            const today = new Date();
+            today.setHours(0, 0, 0, 0);
+
+            const diffDays = Math.round((target.getTime() - today.getTime()) / (1000 * 60 * 60 * 24));
+            if (diffDays > 0) {
+                pill.textContent = `상견례 D-${diffDays}`;
+            } else if (diffDays === 0) {
+                pill.textContent = '오늘, 소중한 만남 · D-DAY';
+            } else {
+                pill.textContent = `소중한 만남 +${Math.abs(diffDays)}일`;
+            }
+        }
+
+        /**
+         * 4. Scroll-Triggered Gentle Reveal
+         */
+        function initScrollReveal() {
+            const sections = document.querySelectorAll('.reveal-section');
+            if (!('IntersectionObserver' in window)) {
+                sections.forEach(el => el.classList.add('is-visible'));
+                return;
+            }
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.08,
+                rootMargin: '0px 0px -24px 0px'
+            });
+
+            sections.forEach(el => observer.observe(el));
+        }
+
+        /**
+         * 5. Clipboard & Share Actions
+         */
+        function copyTextFallback(text, successMessage) {
+            const helper = document.getElementById('clipboard-helper');
+            try {
+                if (helper) {
+                    helper.value = text;
+                    helper.classList.remove('sr-only');
+                    helper.select();
+                    helper.setSelectionRange(0, 99999);
+                    const ok = document.execCommand('copy');
+                    helper.classList.add('sr-only');
+                    if (ok) {
+                        showToast(successMessage);
+                        return;
+                    }
+                }
+            } catch (e) {}
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text)
+                    .then(() => showToast(successMessage))
+                    .catch(() => showToast(text));
+            } else {
+                showToast(text);
+            }
+        }
+
+        function copyAddress() {
+            copyTextFallback('인천 연수구 테크노파크로 180', '주소가 복사되었습니다');
+        }
+
+        function copyInvitationLink() {
+            const shareText = '[김지민 · 최수진 상견례 초대장]\n2026년 12월 19일 (토) 오전 11시 30분\n팔진향 한옥마을점 (인천 연수구 테크노파크로 180)\n예약자명 : 최수진\n네이버 지도 : http://naver.me/Ge8xMgyA';
+            const currentUrl = window.location.href;
+            const payload = currentUrl && currentUrl.startsWith('http') ? currentUrl : shareText;
+            copyTextFallback(payload, '초대장 링크가 복사되었습니다');
+        }
+
+        function shareInvitation() {
+            const shareTitle = '김지민 · 최수진 상견례 초대장';
+            const shareText = '[김지민 · 최수진 상견례 초대장]\n2026년 12월 19일 (토) 오전 11시 30분\n팔진향 한옥마을점 (인천 연수구 테크노파크로 180)\n예약자명 : 최수진\n네이버 지도 : http://naver.me/Ge8xMgyA';
+            const currentUrl = window.location.href;
+
+            if (navigator.share && currentUrl && currentUrl.startsWith('http')) {
+                navigator.share({
+                    title: shareTitle,
+                    text: shareText,
+                    url: currentUrl
+                }).catch(() => {});
+                return;
+            }
+
+            const payload = currentUrl && currentUrl.startsWith('http') ? currentUrl : shareText;
+            copyTextFallback(payload, '초대장 안내가 복사되었습니다');
+        }
+
+        /**
+         * 6. Generate & Download .ics Calendar File (2026-12-19 11:30 KST)
+         */
+        function downloadICS() {
+            const icsLines = [
+                'BEGIN:VCALENDAR',
+                'VERSION:2.0',
+                'PRODID:-//Jimin & Sujin Family Meeting//KR',
+                'CALSCALE:GREGORIAN',
+                'METHOD:PUBLISH',
+                'BEGIN:VEVENT',
+                'UID:sanggyeonrye-20261219-songdo@invitation',
+                'DTSTAMP:20261211T000000Z',
+                'DTSTART:20261219T023000Z',
+                'DTEND:20261219T043000Z',
+                'SUMMARY:김지민 · 최수진 양가 상견례',
+                'LOCATION:팔진향 한옥마을점 (인천 연수구 테크노파크로 180)',
+                'DESCRIPTION:김지민 · 최수진 양가 상견례\\n장소: 팔진향 한옥마을점 (인천 연수구 테크노파크로 180)\\n예약자명: 최수진\\n주차 안내: 건물 내 주차 공간이 없을 시에는 송도센트럴파크 지하 주차장을 이용해 주시기 바랍니다.',
+                'BEGIN:VALARM',
+                'TRIGGER:-P1D',
+                'ACTION:DISPLAY',
+                'DESCRIPTION:내일 오전 11시 30분 김지민 · 최수진 양가 상견례가 있습니다.',
+                'END:VALARM',
+                'BEGIN:VALARM',
+                'TRIGGER:-PT2H',
+                'ACTION:DISPLAY',
+                'DESCRIPTION:2시간 후 김지민 · 최수진 양가 상견례가 있습니다.',
+                'END:VALARM',
+                'END:VEVENT',
+                'END:VCALENDAR'
+            ].join('\r\n');
+
+            try {
+                const blob = new Blob([icsLines], { type: 'text/calendar;charset=utf-8' });
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.setAttribute('download', '김지민_최수진_상견례.ics');
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+                setTimeout(() => URL.revokeObjectURL(url), 1000);
+                showToast('캘린더 일정 파일이 저장되었습니다. 파일을 열면 휴대폰 캘린더에 바로 등록됩니다.');
+            } catch (e) {
+                showToast('일정 저장 중 오류가 발생했습니다');
+            }
+        }
+
+        /**
+         * 7. Minimalist Toast Notification
+         */
+        function showToast(message) {
+            const toast = document.getElementById('minimal-toast');
+            const textEl = document.getElementById('minimal-toast-text');
+            if (!toast || !textEl) return;
+
+            textEl.textContent = message;
+            toast.classList.remove('opacity-0', 'translate-y-3');
+            toast.classList.add('opacity-100', 'translate-y-0');
+
+            if (toastTimeout) clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.remove('opacity-100', 'translate-y-0');
+                toast.classList.add('opacity-0', 'translate-y-3');
+            }, 2500);
+        }
+
+        window.onload = function () {
+            updateDDay();
+            initScrollReveal();
+        };
+    </script>
+</body>
+</html>
