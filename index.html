@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=2.0" />
+  <title>김지민 · 최수진 양가 상견례 초대장</title>
+
+  <!-- 카카오톡 · SNS 공유 미리보기 (Open Graph) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="양가 상견례 초대장" />
+  <meta property="og:title" content="김지민 · 최수진 양가 상견례 초대장" />
+  <meta property="og:description" content="2026년 12월 19일 (토) 오전 11시 30분 · 송도 팔진향 한옥마을점" />
+  <meta property="og:url" content="https://banana1902.github.io/invitation/" />
+  <meta property="og:image" content="https://banana1902.github.io/invitation/og-thumb.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="김지민 · 최수진 양가 상견례 초대장" />
+  <meta name="twitter:description" content="2026년 12월 19일 (토) 오전 11시 30분 · 송도 팔진향 한옥마을점" />
+  <meta name="twitter:image" content="https://banana1902.github.io/invitation/og-thumb.png" />
+
+  <!-- 웹폰트 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Gowun+Batang:wght@400;700&family=Noto+Serif+KR:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-outer: #EFECE6;
+      --bg-paper: #FAF8F5;
+      --bg-card: #F3EFE8;
+      --ink-main: #2A2623;
+      --ink-sub: #655E57;
+      --ink-muted: #8E867D;
+      --accent: #6E353B;
+      --accent-soft: rgba(110, 53, 59, 0.12);
+      --hairline: rgba(42, 38, 35, 0.14);
+      --hairline-strong: rgba(42, 38, 35, 0.28);
+      --scale: 1;
+    }
+
+    html.large-text {
+      --scale: 1.16;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      background-color: var(--bg-outer);
+      color: var(--ink-main);
+      font-family: 'Noto Serif KR', 'Gowun Batang', serif;
+      line-height: 1.8;
+      display: flex;
+      justify-content: center;
+      min-height: 100vh;
+      word-break: keep-all;
+    }
+
+    .frame {
+      width: 100%;
+      max-width: 440px;
+      background-color: var(--bg-paper);
+      background-image:
+        radial-gradient(rgba(110, 95, 80, 0.045) 1px, transparent 0),
+        radial-gradient(rgba(110, 95, 80, 0.03) 1px, transparent 0);
+      background-size: 24px 24px;
+      background-position: 0 0, 12px 12px;
+      min-height: 100vh;
+      position: relative;
+      box-shadow: 0 0 40px rgba(35, 30, 25, 0.07);
+      overflow-x: hidden;
+    }
+
+    /* 반투명 벨럼 커버 오프닝 */
+    .vellum-cover {
+      position: fixed;
+      inset: 0;
+      max-width: 440px;
+      margin: 0 auto;
+      z-index: 100;
+      background: linear-gradient(180deg, rgba(250, 248, 245, 0.96) 0%, rgba(242, 237, 228, 0.97) 100%);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 28px;
+      text-align: center;
+      transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1), transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+      cursor: pointer;
+    }
+
+    .vellum-cover.opened {
+      opacity: 0;
+      transform: translateY(-16px);
+      pointer-events: none;
+    }
+
+    .vellum-inner {
+      width: 100%;
+      height: 100%;
+      border: 0.5px solid var(--hairline-strong);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 32px 20px;
+      position: relative;
+    }
+
+    .vellum-en {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 12px;
+      letter-spacing: 0.32em;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    .vellum-sub {
+      font-size: 14px;
+      color: var(--ink-sub);
+      letter-spacing: 0.08em;
+      margin-bottom: 10px;
+    }
+
+    .vellum-names {
+      font-size: 24px;
+      font-weight: 500;
+      letter-spacing: 0.16em;
+      color: var(--ink-main);
+      margin-bottom: 40px;
+    }
+
+    .wax-seal-btn {
+      width: 78px;
+      height: 78px;
+      border-radius: 50%;
+      border: 0.5px solid var(--accent);
+      background: radial-gradient(circle at 35% 30%, #834249, #5E2B30);
+      color: #F8F3EC;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 20px rgba(94, 43, 48, 0.22), inset 0 0 0 4px rgba(248, 243, 236, 0.14);
+      transition: transform 0.25s ease;
+    }
+
+    .vellum-cover:hover .wax-seal-btn {
+      transform: scale(1.04);
+    }
+
+    .wax-monogram {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 21px;
+      letter-spacing: 0.04em;
+      line-height: 1;
+    }
+
+    .vellum-hint {
+      margin-top: 22px;
+      font-size: 12px;
+      color: var(--ink-muted);
+      letter-spacing: 0.1em;
+      animation: pulseHint 2.2s ease-in-out infinite;
+    }
+
+    @keyframes pulseHint {
+      0%, 100% { opacity: 0.55; }
+      50% { opacity: 1; }
+    }
+
+    /* 상단 유틸 바 */
+    .top-bar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 20px;
+      background: rgba(250, 248, 245, 0.88);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border-bottom: 0.5px solid var(--hairline);
+    }
+
+    .top-brand {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 13px;
+      letter-spacing: 0.22em;
+      color: var(--ink-muted);
+    }
+
+    .font-toggle {
+      background: transparent;
+      border: 0.5px solid var(--hairline-strong);
+      color: var(--ink-sub);
+      font-family: inherit;
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    html.large-text .font-toggle {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #FAF8F5;
+    }
+
+    /* 공통 섹션 */
+    section {
+      padding: 54px 28px;
+      border-bottom: 0.5px solid var(--hairline);
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    section.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .sec-kicker {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: calc(12px * var(--scale));
+      letter-spacing: 0.28em;
+      color: var(--accent);
+      text-transform: uppercase;
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .sec-title {
+      font-size: calc(19px * var(--scale));
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-align: center;
+      color: var(--ink-main);
+      margin-bottom: 28px;
+    }
+
+    /* 히어로 섹션 */
+    .hero {
+      padding-top: 44px;
+      text-align: center;
+    }
+
+    .arch-box {
+      width: 248px;
+      margin: 0 auto 30px;
+      padding: 12px;
+      border: 0.5px solid var(--hairline-strong);
+      border-radius: 130px 130px 4px 4px;
+      background: var(--bg-card);
+    }
+
+    .arch-inner {
+      border: 0.5px solid rgba(110, 53, 59, 0.24);
+      border-radius: 120px 120px 2px 2px;
+      padding: 26px 16px 20px;
+      background: #FCFBF9;
+    }
+
+    .hero-names {
+      font-size: calc(23px * var(--scale));
+      font-weight: 500;
+      letter-spacing: 0.16em;
+      color: var(--ink-main);
+      margin-bottom: 10px;
+    }
+
+    .hero-names span {
+      color: var(--accent);
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      margin: 0 4px;
+    }
+
+    .hero-caption {
+      font-size: calc(13.5px * var(--scale));
+      color: var(--ink-sub);
+      margin-bottom: 22px;
+    }
+
+    .hero-datetime {
+      border-top: 0.5px solid var(--hairline);
+      border-bottom: 0.5px solid var(--hairline);
+      padding: 16px 0;
+      margin: 0 auto;
+      max-width: 280px;
+    }
+
+    .hero-date {
+      font-size: calc(15.5px * var(--scale));
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      color: var(--ink-main);
+    }
+
+    .hero-time {
+      font-size: calc(14.5px * var(--scale));
+      color: var(--accent);
+      margin-top: 2px;
+      letter-spacing: 0.05em;
+    }
+
+    .hero-place {
+      margin-top: 14px;
+      font-size: calc(14px * var(--scale));
+      color: var(--ink-sub);
+      letter-spacing: 0.04em;
+    }
+
+    /* 인사말 */
+    .greeting-text {
+      text-align: center;
+      font-size: calc(14.5px * var(--scale));
+      line-height: 2.1;
+      color: var(--ink-main);
+    }
+
+    .greeting-sign {
+      margin-top: 30px;
+      text-align: center;
+      font-size: calc(14px * var(--scale));
+      color: var(--ink-sub);
+      letter-spacing: 0.08em;
+    }
+
+    /* 달력 */
+    .cal-wrap {
+      border-top: 0.5px solid var(--hairline-strong);
+      border-bottom: 0.5px solid var(--hairline-strong);
+      padding: 24px 12px;
+      margin-bottom: 22px;
+    }
+
+    .cal-head {
+      text-align: center;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: calc(17px * var(--scale));
+      letter-spacing: 0.18em;
+      color: var(--ink-main);
+      margin-bottom: 18px;
+    }
+
+    .cal-grid {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      text-align: center;
+      row-gap: 10px;
+      font-size: calc(13px * var(--scale));
+    }
+
+    .cal-dow {
+      font-size: calc(11.5px * var(--scale));
+      color: var(--ink-muted);
+      padding-bottom: 6px;
+    }
+
+    .cal-dow.sun, .cal-day.sun {
+      color: #9B4A4A;
+    }
+
+    .cal-day {
+      height: 32px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--ink-sub);
+    }
+
+    .cal-day.target {
+      width: 32px;
+      height: 32px;
+      margin: 0 auto;
+      border-radius: 50%;
+      background: var(--accent);
+      color: #FAF8F5;
+      font-weight: 500;
+    }
+
+    .dday-note {
+      text-align: center;
+      font-size: calc(13.5px * var(--scale));
+      color: var(--ink-sub);
+      margin-bottom: 20px;
+    }
+
+    .dday-note strong {
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    /*
