@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=2.0" />
+  <title>김지민 · 최수진 양가 상견례 초대장</title>
+
+  <!-- 카카오톡 · SNS 공유 미리보기 (Open Graph) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="양가 상견례 초대장" />
+  <meta property="og:title" content="김지민 · 최수진 양가 상견례 초대장" />
+  <meta property="og:description" content="2026년 12월 19일 (토) 오전 11시 30분 · 송도 팔진향 한옥마을점" />
+  <meta property="og:url" content="https://banana1902.github.io/invitation/" />
+  <meta property="og:image" content="https://banana1902.github.io/invitation/og-thumb.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="김지민 · 최수진 양가 상견례 초대장" />
+  <meta name="twitter:description" content="2026년 12월 19일 (토) 오전 11시 30분 · 송도 팔진향 한옥마을점" />
+  <meta name="twitter:image" content="https://banana1902.github.io/invitation/og-thumb.png" />
+
+  <!-- 웹폰트 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Gowun+Batang:wght@400;700&family=Noto+Serif+KR:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-outer: #EFECE6;
+      --bg-paper: #FAF8F5;
+      --bg-card: #F3EFE8;
+      --ink-main: #2A2623;
+      --ink-sub: #655E57;
+      --ink-muted: #8E867D;
+      --accent: #6E353B;
+      --accent-soft: rgba(110, 53, 59, 0.12);
+      --hairline: rgba(42, 38, 35, 0.14);
+      --hairline-strong: rgba(42, 38, 35, 0.28);
+      --scale: 1;
+    }
+
+    html.large-text {
+      --scale: 1.16;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      background-color: var(--bg-outer);
+      color: var(--ink-main);
+      font-family: 'Noto Serif KR', 'Gowun Batang', serif;
+      line-height: 1.8;
+      display: flex;
+      justify-content: center;
+      min-height: 100vh;
+      word-break: keep-all;
+    }
+
+    .frame {
+      width: 100%;
+      max-width: 440px;
+      background-color: var(--bg-paper);
+      background-image:
+        radial-gradient(rgba(110, 95, 80, 0.045) 1px, transparent 0),
+        radial-gradient(rgba(110, 95, 80, 0.03) 1px, transparent 0);
+      background-size: 24px 24px;
+      background-position: 0 0, 12px 12px;
+      min-height: 100vh;
+      position: relative;
+      box-shadow: 0 0 40px rgba(35, 30, 25, 0.07);
+      overflow-x: hidden;
+    }
+
+    /* 반투명 벨럼 커버 오프닝 */
+    .vellum-cover {
+      position: fixed;
+      inset: 0;
+      max-width: 440px;
+      margin: 0 auto;
+      z-index: 100;
+      background: linear-gradient(180deg, rgba(250, 248, 245, 0.96) 0%, rgba(242, 237, 228, 0.97) 100%);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 28px;
+      text-align: center;
+      transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1), transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+      cursor: pointer;
+    }
+
+    .vellum-cover.opened {
+      opacity: 0;
+      transform: translateY(-16px);
+      pointer-events: none;
+    }
+
+    .vellum-inner {
+      width: 100%;
+      height: 100%;
+      border: 0.5px solid var(--hairline-strong);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 32px 20px;
+      position: relative;
+    }
+
+    .vellum-en {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 12px;
+      letter-spacing: 0.32em;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    .vellum-sub {
+      font-size: 14px;
+      color: var(--ink-sub);
+      letter-spacing: 0.08em;
+      margin-bottom: 10px;
+    }
+
+    .vellum-names {
+      font-size: 24px;
+      font-weight: 500;
+      letter-spacing: 0.16em;
+      color: var(--ink-main);
+      margin-bottom: 40px;
+    }
+
+    .wax-seal-btn {
+      width: 78px;
+      height: 78px;
+      border-radius: 50%;
+      border: 0.5px solid var(--accent);
+      background: radial-gradient(circle at 35% 30%, #834249, #5E2B30);
+      color: #F8F3EC;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 20px rgba(94, 43, 48, 0.22), inset 0 0 0 4px rgba(248, 243, 236, 0.14);
+      transition: transform 0.25s ease;
+    }
+
+    .vellum-cover:hover .wax-seal-btn {
+      transform: scale(1.04);
+    }
+
+    .wax-monogram {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 21px;
+      letter-spacing: 0.04em;
+      line-height: 1;
+    }
+
+    .vellum-hint {
+      margin-top: 22px;
+      font-size: 12px;
+      color: var(--ink-muted);
+      letter-spacing: 0.1em;
+      animation: pulseHint 2.2s ease-in-out infinite;
+    }
+
+    @keyframes pulseHint {
+      0%, 100% { opacity: 0.55; }
+      50% { opacity: 1; }
+    }
+
+    /* 상단 유틸 바 */
+    .top-bar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 20px;
+      background: rgba(250, 248, 245, 0.88);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border-bottom: 0.5px solid var(--hairline);
+    }
+
+    .top-brand {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 13px;
+      letter-spacing: 0.22em;
+      color: var(--ink-muted);
+    }
+
+    .font-toggle {
+      background: transparent;
+      border: 0.5px solid var(--hairline-strong);
+      color: var(--ink-sub);
+      font-family: inherit;
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    html.large-text .font-toggle {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #FAF8F5;
+    }
+
+    /* 공통 섹션 */
+    section {
+      padding: 54px 28px;
+      border-bottom: 0.5px solid var(--hairline);
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    section.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .sec-kicker {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: calc(12px * var(--scale));
+      letter-spacing: 0.28em;
+      color: var(--accent);
+      text-transform: uppercase;
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .sec-title {
+      font-size: calc(19px * var(--scale));
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-align: center;
+      color: var(--ink-main);
+      margin-bottom: 28px;
+    }
+
+    /* 히어로 섹션 */
+    .hero {
+      padding-top: 44px;
+      text-align: center;
+    }
+
+    .arch-box {
+      width: 248px;
+      margin: 0 auto 30px;
+      padding: 12px;
+      border: 0.5px solid var(--hairline-strong);
+      border-radius: 130px 130px 4px 4px;
+      background: var(--bg-card);
+    }
+
+    .arch-inner {
+      border: 0.5px solid rgba(110, 53, 59, 0.24);
+      border-radius: 120px 120px 2px 2px;
+      padding: 26px 16px 20px;
+      background: #FCFBF9;
+    }
+
+    .hero-names {
+      font-size: calc(23px * var(--scale));
+      font-weight: 500;
+      letter-spacing: 0.16em;
+      color: var(--ink-main);
+      margin-bottom: 10px;
+    }
+
+    .hero-names span {
+      color: var(--accent);
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      margin: 0 4px;
+    }
+
+    .hero-caption {
+      font-size: calc(13.5px * var(--scale));
+      color: var(--ink-sub);
+      margin-bottom: 22px;
+    }
+
+    .hero-datetime {
+      border-top: 0.5px solid var(--hairline);
+      border-bottom: 0.5px solid var(--hairline);
+      padding: 16px 0;
+      margin: 0 auto;
+      max-width: 280px;
+    }
+
+    .hero-date {
+      font-size: calc(15.5px * var(--scale));
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      color: var(--ink-main);
+    }
+
+    .hero-time {
+      font-size: calc(14.5px * var(--scale));
+      color: var(--accent);
+      margin-top: 2px;
+      letter-spacing: 0.05em;
+    }
+
+    .hero-place {
+      margin-top: 14px;
+      font-size: calc(14px * var(--scale));
+      color: var(--ink-sub);
+      letter-spacing: 0.04em;
+    }
+
+    /* 인사말 */
+    .greeting-text {
+      text-align: center;
+      font-size: calc(14.5px * var(--scale));
+      line-height: 2.1;
+      color: var(--ink-main);
+    }
+
+    .greeting-sign {
+      margin-top: 30px;
+      text-align: center;
+      font-size: calc(14px * var(--scale));
+      color: var(--ink-sub);
+      letter-spacing: 0.08em;
+    }
+
+    /* 달력 */
+    .cal-wrap {
+      border-top: 0.5px solid var(--hairline-strong);
+      border-bottom: 0.5px solid var(--hairline-strong);
+      padding: 24px 12px;
+      margin-bottom: 22px;
+    }
+
+    .cal-head {
+      text-align: center;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: calc(17px * var(--scale));
+      letter-spacing: 0.18em;
+      color: var(--ink-main);
+      margin-bottom: 18px;
+    }
+
+    .cal-grid {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      text-align: center;
+      row-gap: 10px;
+      font-size: calc(13px * var(--scale));
+    }
+
+    .cal-dow {
+      font-size: calc(11.5px * var(--scale));
+      color: var(--ink-muted);
+      padding-bottom: 6px;
+    }
+
+    .cal-dow.sun, .cal-day.sun {
+      color: #9B4A4A;
+    }
+
+    .cal-day {
+      height: 32px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--ink-sub);
+    }
+
+    .cal-day.target {
+      width: 32px;
+      height: 32px;
+      margin: 0 auto;
+      border-radius: 50%;
+      background: var(--accent);
+      color: #FAF8F5;
+      font-weight: 500;
+    }
+
+    .dday-note {
+      text-align: center;
+      font-size: calc(13.5px * var(--scale));
+      color: var(--ink-sub);
+      margin-bottom: 0;
+    }
+
+    .dday-note strong {
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    /* 버튼 스타일 */
+    .btn-row {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .btn {
+      width: 100%;
+      padding: 13px 16px;
+      font-family: inherit;
+      font-size: calc(13.5px * var(--scale));
+      letter-spacing: 0.05em;
+      border-radius: 2px;
+      cursor: pointer;
+      text-align: center;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: background-color 0.2s ease, opacity 0.2s ease;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #FAF8F5;
+      border: 0.5px solid var(--accent);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--ink-main);
+      border: 0.5px solid var(--hairline-strong);
+    }
+
+    .btn:active {
+      opacity: 0.82;
+    }
+
+    /* 오시는 길 */
+    .venue-box {
+      text-align: center;
+      margin-bottom: 22px;
+    }
+
+    .venue-name {
+      font-size: calc(17px * var(--scale));
+      font-weight: 500;
+      color: var(--ink-main);
+      margin-bottom: 4px;
+    }
+
+    .venue-addr {
+      font-size: calc(13.5px * var(--scale));
+      color: var(--ink-sub);
+    }
+
+    .venue-res {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 3px 12px;
+      border: 0.5px solid var(--hairline-strong);
+      font-size: calc(12.5px * var(--scale));
+      color: var(--accent);
+    }
+
+    .map-card {
+      border: 0.5px solid var(--hairline-strong);
+      background: #F4F0E8;
+      padding: 10px;
+      margin-bottom: 16px;
+    }
+
+    .map-card svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .info-list {
+      margin-top: 26px;
+      border-top: 0.5px solid var(--hairline);
+    }
+
+    .info-item {
+      padding: 16px 0;
+      border-bottom: 0.5px solid var(--hairline);
+    }
+
+    .info-label {
+      font-size: calc(13px * var(--scale));
+      font-weight: 500;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+
+    .info-desc {
+      font-size: calc(13.5px * var(--scale));
+      color: var(--ink-sub);
+      line-height: 1.75;
+    }
+
+    /* 푸터 */
+    footer {
+      padding: 44px 28px 56px;
+      text-align: center;
+    }
+
+    .footer-sign {
+      font-size: calc(14.5px * var(--scale));
+      letter-spacing: 0.14em;
+      color: var(--ink-main);
+      margin-bottom: 22px;
+    }
+
+    .footer-actions {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      font-size: calc(12.5px * var(--scale));
+    }
+
+    .text-link {
+      background: none;
+      border: none;
+      color: var(--ink-sub);
+      font-family: inherit;
+      font-size: inherit;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+      cursor: pointer;
+    }
+
+    /* 토스트 알림 */
+    .toast {
+      position: fixed;
+      bottom: 26px;
+      left: 50%;
+      transform: translateX(-50%) translateY(16px);
+      background: rgba(42, 38, 35, 0.94);
+      color: #FAF8F5;
+      padding: 11px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease, transform 0.25s ease;
+      z-index: 200;
+      white-space: nowrap;
+      max-width: 90vw;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <!-- 반투명 벨럼 커버 -->
+    <div class="vellum-cover" id="vellumCover" onclick="openInvitation()">
+      <div class="vellum-inner">
+        <div class="vellum-en">Invitation</div>
+        <div class="vellum-sub">양가 상견례에 초대합니다</div>
+        <div class="vellum-names">김지민 · 최수진</div>
+        <div class="wax-seal-btn" aria-label="초대장 열기">
+          <span class="wax-monogram">J&amp;S</span>
+        </div>
+        <div class="vellum-hint">인장을 터치하여 초대장을 열어주세요</div>
+      </div>
+    </div>
+
+    <!-- 상단 바 -->
+    <header class="top-bar">
+      <span class="top-brand">J &amp; S · 2026. 12. 19</span>
+      <button type="button" class="font-toggle" id="fontToggle" onclick="toggleLargeText()">글자 크게</button>
+    </header>
+
+    <!-- 1. 첫 화면 히어로 -->
+    <section class="hero visible">
+      <div class="sec-kicker">Family Gathering</div>
+      <div class="arch-box">
+        <div class="arch-inner">
+          <!-- 미니멀 보태니컬 라인 일러스트 -->
+          <svg width="110" height="86" viewBox="0 0 110 86" fill="none" xmlns="http://www.w3.org/2000/svg" style="margin-bottom: 12px;">
+            <path d="M55 76V18" stroke="#6E353B" stroke-width="0.8"/>
+            <path d="M55 62C42 58 34 48 35 37C45 39 52 48 55 62Z" stroke="#6E353B" stroke-width="0.8" fill="rgba(110,53,59,0.06)"/>
+            <path d="M55 54C68 50 76 40 75 29C65 31 58 40 55 54Z" stroke="#6E353B" stroke-width="0.8" fill="rgba(110,53,59,0.06)"/>
+            <path d="M55 40C45 35 40 26 42 17C50 20 54 28 55 40Z" stroke="#6E353B" stroke-width="0.8" fill="rgba(110,53,59,0.06)"/>
+            <circle cx="55" cy="14" r="3" stroke="#6E353B" stroke-width="0.8"/>
+          </svg>
+          <div class="hero-names">김지민 <span>&amp;</span> 최수진</div>
+          <div class="hero-caption">양가 가족분들을 모시고<br/>상견례 자리에 초대합니다</div>
+        </div>
+      </div>
+
+      <div class="hero-datetime">
+        <div class="hero-date">2026년 12월 19일 토요일</div>
+        <div class="hero-time">오전 11시 30분</div>
+      </div>
+      <div class="hero-place">송도 팔진향 한옥마을점</div>
+    </section>
+
+    <!-- 2. 인사말 -->
+    <section>
+      <div class="sec-kicker">Greeting</div>
+      <h2 class="sec-title">초대의 말씀</h2>
+      <p class="greeting-text">
+        두 사람이 한마음으로 걸어온 시간 끝에<br/>
+        이제 평생을 함께할 약속을 나누려 합니다.<br/><br/>
+        그 소중한 시작에 앞서<br/>
+        양가 어르신들과 가족분들을 모시고<br/>
+        따뜻한 인사를 나누는 자리를 마련했습니다.<br/><br/>
+        바쁘신 연말 귀한 걸음 해주시어<br/>
+        두 사람의 앞날을 축복해 주시면 감사하겠습니다.
+      </p>
+      <div class="greeting-sign">김지민 · 최수진 드림</div>
+    </section>
+
+    <!-- 3. 일정 및 캘린더 -->
+    <section>
+      <div class="sec-kicker">Date &amp; Time</div>
+      <h2 class="sec-title">일정 안내</h2>
+
+      <div class="cal-wrap">
+        <div class="cal-head">2026. 12</div>
+        <div class="cal-grid">
+          <div class="cal-dow sun">SUN</div>
+          <div class="cal-dow">MON</div>
+          <div class="cal-dow">TUE</div>
+          <div class="cal-dow">WED</div>
+          <div class="cal-dow">THU</div>
+          <div class="cal-dow">FRI</div>
+          <div class="cal-dow">SAT</div>
+
+          <div class="cal-day"></div>
+          <div class="cal-day"></div>
+          <div class="cal-day">1</div>
+          <div class="cal-day">2</div>
+          <div class="cal-day">3</div>
+          <div class="cal-day">4</div>
+          <div class="cal-day">5</div>
+
+          <div class="cal-day sun">6</div>
+          <div class="cal-day">7</div>
+          <div class="cal-day">8</div>
+          <div class="cal-day">9</div>
+          <div class="cal-day">10</div>
+          <div class="cal-day">11</div>
+          <div class="cal-day">12</div>
+
+          <div class="cal-day sun">13</div>
+          <div class="cal-day">14</div>
+          <div class="cal-day">15</div>
+          <div class="cal-day">16</div>
+          <div class="cal-day">17</div>
+          <div class="cal-day">18</div>
+          <div class="cal-day"><span class="cal-day target">19</span></div>
+
+          <div class="cal-day sun">20</div>
+          <div class="cal-day">21</div>
+          <div class="cal-day">22</div>
+          <div class="cal-day">23</div>
+          <div class="cal-day">24</div>
+          <div class="cal-day">25</div>
+          <div class="cal-day">26</div>
+
+          <div class="cal-day sun">27</div>
+          <div class="cal-day">28</div>
+          <div class="cal-day">29</div>
+          <div class="cal-day">30</div>
+          <div class="cal-day">31</div>
+          <div class="cal-day"></div>
+          <div class="cal-day"></div>
+        </div>
+      </div>
+
+      <div class="dday-note" id="ddayNote">2026년 12월 19일 토요일 오전 11시 30분</div>
+    </section>
+
+    <!-- 4. 오시는 길 -->
+    <section>
+      <div class="sec-kicker">Location</div>
+      <h2 class="sec-title">오시는 길</h2>
+
+      <div class="venue-box">
+        <div class="venue-name">팔진향 한옥마을점</div>
+        <div class="venue-addr">인천 연수구 테크노파크로 180</div>
+        <div class="venue-res">예약자명 : 최수진</div>
+      </div>
+
+      <!-- 송도 약도 일러스트 -->
+      <div class="map-card">
+        <svg viewBox="0 0 360 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="360" height="240" fill="#F4F0E8"/>
+          <!-- 센트럴파크 녹지 -->
+          <path d="M22 22H145L115 78H22V22Z" fill="#E3E8DC"/>
+          <text x="44" y="52" fill="#6E7A65" font-size="10" font-family="Noto Serif KR, serif">송도센트럴파크</text>
+          <!-- 도로망 -->
+          <path d="M55 15L185 225" stroke="#DFD7CA" stroke-width="9"/>
+          <path d="M25 118L335 55" stroke="#DFD7CA" stroke-width="8"/>
+          <path d="M125 225L295 85" stroke="#DFD7CA" stroke-width="8"/>
+          <path d="M165 25L330 165" stroke="#DFD7CA" stroke-width="7"/>
+          <!-- 역 표시 -->
+          <circle cx="82" cy="86" r="10" fill="#8C7B6B"/>
+          <text x="82" y="90" text-anchor="middle" fill="#FAF8F5" font-size="9" font-weight="600">M</text>
+          <text x="97" y="89" fill="#5D564F" font-size="9.5" font-family="Noto Serif KR, serif">센트럴파크역</text>
+
+          <circle cx="176" cy="208" r="10" fill="#8C7B6B"/>
+          <text x="176" y="212" text-anchor="middle" fill="#FAF8F5" font-size="9" font-weight="600">M</text>
+          <text x="122" y="211" fill="#5D564F" font-size="9.5" font-family="Noto Serif KR, serif">인천대입구역</text>
+
+          <!-- 목적지 핀 -->
+          <circle cx="182" cy="126" r="22" fill="rgba(110, 53, 59, 0.14)"/>
+          <path d="M182 102C173.7 102 167 108.7 167 117C167 128.2 182 142 182 142C182 142 197 128.2 197 117C197 108.7 190.3 102 182 102Z" fill="#6E353B"/>
+          <circle cx="182" cy="117" r="5" fill="#FAF8F5"/>
+          <rect x="126" y="75" width="112" height="21" rx="2" fill="#FAF8F5" stroke="#6E353B" stroke-width="0.6"/>
+          <text x="182" y="89" text-anchor="middle" fill="#6E353B" font-size="10.5" font-weight="600" font-family="Noto Serif KR, serif">팔진향 한옥마을점</text>
+        </svg>
+      </div>
+
+      <div class="btn-row">
+        <a class="btn btn-primary" href="https://map.naver.com/p/search/%EC%9D%B8%EC%B2%9C%20%EC%97%B0%EC%88%98%EA%B5%AC%20%ED%85%8C%ED%81%AC%EB%85%B8%ED%8C%8C%ED%81%AC%EB%A1%9C%20180" target="_blank" rel="noopener noreferrer">네이버 지도 바로가기</a>
+        <button type="button" class="btn btn-outline" onclick="copyAddress()">주소 복사하기</button>
+      </div>
+
+      <div class="info-list">
+        <div class="info-item">
+          <div class="info-label">주차 안내</div>
+          <div class="info-desc">건물 내 주차 공간을 이용해 주시기 바라며, 건물 내 주차 공간이 없을 시에는 송도센트럴파크 지하 주차장을 이용해 주시기 바랍니다.</div>
+        </div>
+        <div class="info-item">
+          <div class="info-label">지하철 안내</div>
+          <div class="info-desc">인천 1호선 센트럴파크역 또는 인천대입구역 하차 후 도보 및 택시 이동이 편리합니다.</div>
+        </div>
+        <div class="info-item">
+          <div class="info-label">예약 안내</div>
+          <div class="info-desc">매장 도착 후 예약자명 <strong>최수진</strong>으로 말씀해 주시면 안내받으실 수 있습니다.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 푸터 -->
+    <footer>
+      <div class="footer-sign">김지민 · 최수진 올림</div>
+      <div class="footer-actions">
+        <button type="button" class="text-link" onclick="copyInviteLink()">초대장 링크 복사</button>
+        <button type="button" class="text-link" onclick="shareInvite()">공유하기</button>
+      </div>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const SHARE_URL = 'https://banana1902.github.io/invitation/';
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => el.classList.remove('show'), 2600);
+    }
+
+    function openInvitation() {
+      const cover = document.getElementById('vellumCover');
+      cover.classList.add('opened');
+    }
+
+    function toggleLargeText() {
+      const root = document.documentElement;
+      const btn = document.getElementById('fontToggle');
+      const isLarge = root.classList.toggle('large-text');
+      btn.textContent = isLarge ? '기본 글자' : '글자 크게';
+      showToast(isLarge ? '큰 글씨 모드로 전환되었습니다.' : '기본 글씨 크기로 돌아왔습니다.');
+    }
+
+    function fallbackCopy(text, successMsg) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text)
+          .then(() => showToast(successMsg))
+          .catch(() => legacyCopy(text, successMsg));
+      } else {
+        legacyCopy(text, successMsg);
+      }
+    }
+
+    function legacyCopy(text, successMsg) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast(successMsg);
+      } catch (e) {
+        prompt('아래 내용을 복사해 주세요:', text);
+      }
+      document.body.removeChild(ta);
+    }
+
+    function copyAddress() {
+      fallbackCopy('인천 연수구 테크노파크로 180 (팔진향 한옥마을점)', '매장 주소가 복사되었습니다.');
+    }
+
+    function copyInviteLink() {
+      const url = window.location.protocol.startsWith('http') ? window.location.href : SHARE_URL;
+      fallbackCopy(url, '초대장 링크가 복사되었습니다.');
+    }
+
+    function shareInvite() {
+      const url = window.location.protocol.startsWith('http') ? window.location.href : SHARE_URL;
+      if (navigator.share) {
+        navigator.share({
+          title: '김지민 · 최수진 양가 상견례 초대장',
+          text: '2026년 12월 19일 (토) 오전 11시 30분 · 송도 팔진향 한옥마을점',
+          url: url
+        }).catch(() => {});
+      } else {
+        copyInviteLink();
+      }
+    }
+
+    // D-Day 표시 및 스크롤 애니메이션
+    (function init() {
+      const target = new Date('2026-12-19T00:00:00+09:00');
+      const now = new Date();
+      const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+      const diff = Math.round((target - today) / (1000 * 60 * 60 * 24));
+      const note = document.getElementById('ddayNote');
+      if (diff > 0) {
+        note.innerHTML = `상견례까지 <strong>D-${diff}</strong> 남았습니다`;
+      } else if (diff === 0) {
+        note.innerHTML = `오늘 <strong>오전 11시 30분</strong>에 뵙겠습니다`;
+      }
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) entry.target.classList.add('visible');
+        });
+      }, { threshold: 0.12 });
+
+      document.querySelectorAll('section').forEach((sec) => observer.observe(sec));
+    })();
+  </script>
+</body>
+</html>
